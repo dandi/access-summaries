@@ -1,9 +1,9 @@
 asset_path	bytes_sent	number_of_requests	number_of_downloads	number_of_views
 sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks2-10m.nwb	364261953	442	101	11
 sub-002-fitted/sub-002-fitted_ses-ks4-10m.nwb	1678261889	593	104	15
-sub-001-fitted/sub-001-fitted_ecephys.nwb	2981937161958	106636	2449	261
+sub-001-fitted/sub-001-fitted_ecephys.nwb	2981937228558	106640	2449	261
 sub-001-fitted/sub-001-fitted_ses-hs-10m.nwb	139561311	327	105	15
-sub-vivo-marques-smith/sub-vivo-marques-smith_ecephys.nwb	365451717034	32143	2280	129
+sub-vivo-marques-smith/sub-vivo-marques-smith_ecephys.nwb	365787326022	32144	2280	129
 sub-vivo-horvath-depth-1/sub-vivo-horvath-depth-1_ecephys.nwb	297592320597	25384	2267	124
 sub-demo-npx-bio-evoked/sub-demo-npx-bio-evoked_ecephys.nwb	41226176253	8825	261	38
 sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks3-10m.nwb	358419817	266	83	8
@@ -37,7 +37,7 @@ sub-001-fitted/sub-001-fitted_ses-ks25.nwb	466432690	229	54	12
 sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks25-10m.nwb	240980179	342	82	12
 sub-002-fitted/sub-002-fitted_ses-hs-10m.nwb	139606533	301	83	12
 sub-002-fitted/sub-002-fitted_ses-ks3.nwb	807326221	373	73	11
-sub-biophy-npx-spont-disconnected/sub-biophy-npx-spont-disconnected_ecephys.nwb	267607396754	16146	213	122
+sub-biophy-npx-spont-disconnected/sub-biophy-npx-spont-disconnected_ecephys.nwb	267613293370	16148	214	122
 sub-004/sub-004_ecephys.nwb	431231306536	20072	233	42
 sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ecephys.nwb	877505293037	42096	2108	17
 sub-002-fitted/sub-002-fitted_ses-ks3-10m.nwb	1319701867	518	79	15
@@ -46,7 +46,7 @@ sub-001-fitted/sub-001-fitted_ses-ks-10m.nwb	310253189	295	70	14
 sub-004-fitted/sub-004-fitted_ses-ks4-10m.nwb	106300137	259	86	9
 sub-002-fitted/sub-002-fitted_ses-ks25.nwb	680774345	319	63	9
 sub-002-fitted/sub-002-fitted_ses-ks2-10m.nwb	358898103	380	82	15
-sub-001-fitted/sub-001-fitted_ses-ks4.nwb	532800277	364	81	14
+sub-001-fitted/sub-001-fitted_ses-ks4.nwb	533848853	365	81	14
 sub-002-fitted/sub-002-fitted_ses-ks25-10m.nwb	603659633	370	67	11
 sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks2-10m.nwb	154567642	288	76	10
 sub-001-fitted/sub-001-fitted_ses-ks2-10m.nwb	214271741	332	72	9
@@ -56,8 +56,8 @@ sub-002-fitted/sub-002-fitted_ses-hs.nwb	430722026	297	78	8
 sub-mearec-synthetics-s2/sub-mearec-synthetics-s2_ecephys.nwb	246022699214	12594	73	21
 sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks25-10m.nwb	184386558	300	85	10
 sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks-10m.nwb	211003477	260	61	9
-sub-005/sub-005_ecephys.nwb	175687318774	6871	120	27
-sub-002-fitted/sub-002-fitted_ecephys.nwb	1735337168780	68988	2280	51
+sub-005/sub-005_ecephys.nwb	175688367350	6872	120	27
+sub-002-fitted/sub-002-fitted_ecephys.nwb	1735338945828	69062	2280	51
 sub-004-fitted/sub-004-fitted_ses-ks-10m.nwb	171878505	304	81	9
 sub-003-fitted/sub-003-fitted_ses-ks25-10m.nwb	119402291	294	79	14
 sub-003-fitted/sub-003-fitted_ses-ks3-10m.nwb	92995129	284	79	12
@@ -70,7 +70,7 @@ sub-vivo-marques-smith/sub-vivo-marques-smith_ses-ks25.nwb	276155326	213	63	11
 sub-001-fitted/sub-001-fitted_ses-ks.nwb	510851448	213	50	13
 sub-vivo-horvath-depth-3/sub-vivo-horvath-depth-3_ses-ks4-10m.nwb	225068701	274	79	9
 sub-demo-npx-bio-evoked/sub-demo-npx-bio-evoked.nwb	36953824	244	144	24
-sub-001/sub-001_ecephys.nwb	1523580362041	43063	357	187
+sub-001/sub-001_ecephys.nwb	1523590847801	43073	357	187
 sub-005-fitted/sub-005-fitted_ses-ks25-10m.nwb	163154242	281	78	14
 sub-003/sub-003_ecephys.nwb	255809552769	7414	167	48
 sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-ks4-10m.nwb	288727209	313	76	10
@@ -78,7 +78,7 @@ sub-002-fitted/sub-002-fitted_ses-ks-10m.nwb	1220377649	388	72	16
 sub-005-fitted/sub-005-fitted_ses-ks2-10m.nwb	160092102	259	68	10
 sub-002-fitted/sub-002-fitted_ses-ks4.nwb	1131957113	404	76	13
 sub-npx-evoked-sf-40Hz/sub-npx-evoked-sf-40Hz_ecephys.nwb	342855200349	17122	120	24
-sub-003-fitted/sub-003-fitted_ecephys.nwb	355823652059	27220	2195	124
+sub-003-fitted/sub-003-fitted_ecephys.nwb	355823652995	27222	2195	124
 sub-001-fitted/sub-001-fitted_ses-ks25-10m.nwb	210747813	281	71	9
 sub-demo-npx-bio-spont/sub-demo-npx-bio-spont_ecephys.nwb	32705735970	3893	98	38
 sub-003-fitted/sub-003-fitted_ses-hs-10m.nwb	69914707	277	97	12
@@ -86,10 +86,10 @@ sub-001-fitted/sub-001-fitted_ses-hs.nwb	184258045	205	65	15
 sub-001-fitted/sub-001-fitted_ses-ks4-10m.nwb	336620445	488	108	13
 sub-biophy-summed-traces-reyes/sub-biophy-summed-traces-reyes_ses-006_ecephys.nwb	11741819686	879	115	28
 sub-004-fitted/sub-004-fitted_ses-ks25-10m.nwb	121096169	265	77	9
-sub-005-fitted/sub-005-fitted_ecephys.nwb	387584438276	29954	2144	34
-sub-004-fitted/sub-004-fitted_ecephys.nwb	345333034549	24136	2165	33
+sub-005-fitted/sub-005-fitted_ecephys.nwb	387585716916	29962	2145	34
+sub-004-fitted/sub-004-fitted_ecephys.nwb	345333198949	24143	2165	33
 sub-003-fitted/sub-003-fitted_ses-ks4-10m.nwb	124195673	317	93	12
-sub-vivo-marques-smith/sub-vivo-marques-smith_ses-hs.nwb	133139465	171	59	9
+sub-vivo-marques-smith/sub-vivo-marques-smith_ses-hs.nwb	135746801	172	60	9
 sub-004-fitted/sub-004-fitted_ses-ks3-10m.nwb	110676197	341	93	12
 sub-004-fitted/sub-004-fitted_ses-hs-10m.nwb	68764617	248	90	11
 sub-vivo-horvath-depth-2/sub-vivo-horvath-depth-2_ses-hs-10m.nwb	74243154	239	80	10
@@ -113,7 +113,7 @@ sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-hs-10m.nwb	42543
 sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-ks3-10m.nwb	41097257	86	15	3
 sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks3-10m.nwb	49662677	73	14	3
 sub-001-fitted/sub-001-fitted_ses-ground-truth-v100-10m.nwb	66037441	75	22	4
-sub-mearec-synthetics-s4/sub-mearec-synthetics-s4_ecephys.nwb	87114347048	4579	20	6
+sub-mearec-synthetics-s4/sub-mearec-synthetics-s4_ecephys.nwb	88739639848	4610	20	6
 sub-001-fitted/sub-001-fitted_ses-ks4-v100-10m.nwb	62666789	77	18	4
 sub-npx-evoked-sf-40Hz-fitted/sub-npx-evoked-sf-40Hz-fitted_ses-hs-10m.nwb	23643441	56	15	2
 sub-mearec-synthetics-buccino/sub-mearec-synthetics-buccino_ses-ks25-10m.nwb	69824981	90	16	4

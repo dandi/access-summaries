@@ -1110,6 +1110,9 @@ BHS: &id003
 BHS/FP:
   latitude: 26.5339
   longitude: -78.6252
+BHS/HI:
+  latitude: 25.5443
+  longitude: -76.7641
 BHS/NP: *id003
 BHS/SW:
   latitude: 25.5237
@@ -1135,6 +1138,9 @@ BJ/Atlantique:
 BJ/Littoral:
   latitude: 6.3663195
   longitude: 2.4170608
+BLM:
+  latitude: 17.902
+  longitude: -62.8332
 BLR:
   latitude: 53.8219
   longitude: 28.4177
@@ -3710,6 +3716,9 @@ GA/Estuaire:
 GA/Woleu-Ntem:
   latitude: 1.2950125
   longitude: 11.8218827
+GAB:
+  latitude: -0.4377
+  longitude: 11.8359
 GAB/1:
   latitude: 0.322
   longitude: 10.1365
@@ -4408,6 +4417,9 @@ HRV/01:
 HRV/02:
   latitude: 46.0883
   longitude: 15.9228
+HRV/03:
+  latitude: 45.4687
+  longitude: 16.4156
 HRV/05:
   latitude: 46.1918
   longitude: 16.3267
@@ -6408,6 +6420,9 @@ LCA/02:
 LCA/06:
   latitude: 14.0664
   longitude: -60.9446
+LCA/11:
+  latitude: 13.7762
+  longitude: -60.9438
 LK/Central Province:
   latitude: 7.381949
   longitude: 80.723428
@@ -6880,6 +6895,9 @@ MDA/NI:
 MDA/OR:
   latitude: 47.3961
   longitude: 28.8156
+MDA/RE:
+  latitude: 47.7014
+  longitude: 28.9515
 MDA/RI:
   latitude: 47.9614
   longitude: 27.5565
@@ -9940,6 +9958,9 @@ SOM/AW: *id045
 SOM/BN:
   latitude: 2.1241
   longitude: 45.436
+SOM/SO:
+  latitude: 3.5689
+  longitude: 45.1924
 SOM/WO: *id045
 SR/Commewijne District:
   latitude: 5.8886395

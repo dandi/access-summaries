@@ -15,9 +15,9 @@ derivatives/micr/sub-MR271/sub-MR271_stain-NEFH_seg-WM_desc-gt_SPIM.nii.gz	14076
 derivatives/micr/sub-NPBB328/sub-NPBB328_stain-NEFH_seg-WM_desc-gt_SPIM.nii.gz	10927428	50	48	2
 derivatives/dwi/sub-I58/sub-I58_dwi_from-HIPCT-to-DWI_xfm.lta	203692	130	128	2
 derivatives/dataset_description.json	46105	103	101	2
-derivatives/dwi/sub-I58/sub-I58_dwi_space-dwi_desc-preproc_dwi.nii.zarr	23220845544	61545	56385	10
+derivatives/dwi/sub-I58/sub-I58_dwi_space-dwi_desc-preproc_dwi.nii.zarr	23220977566	61547	56387	10
 derivatives/dwi/sub-I58/sub-I58_dwi_space-dwi_desc-preproc_dwi.bvals	39936	96	95	1
-derivatives/micr/sub-MR271/sub-MR271_stain-PV_seg-WM2_desc-gt_SPIM.nii.gz	12265447	56	54	2
+derivatives/micr/sub-MR271/sub-MR271_stain-PV_seg-WM2_desc-gt_SPIM.nii.gz	12490690	57	55	2
 derivatives/micr/sub-NPBB328/sub-NPBB328_stain-NEFH_seg-GM_desc-gt_SPIM.nii.gz	7676498	52	48	2
 derivatives/dwi/sub-I58/sub-I58_dwi_space-dwi_desc-preproc_dwi.bvecs	238545	81	80	1
 derivatives/micr/sub-NPBB328/sub-NPBB328_stain-NEFL_seg-GM1_desc-gt_SPIM.nii.gz	10275664	46	45	1
@@ -34,4 +34,4 @@ derivatives/dwi/sub-I58/sub-I58_dwi_space-dwi_model-CSD_tractography.trk	1465156
 derivatives/micr/sub-MR271/sub-MR271_stain-PV_seg-WM1_desc-raw_SPIM.nii.gz	282220420	37	33	3
 derivatives/micr/sub-MR271/sub-MR271_stain-PV_seg-White+Gray+Transition_desc-gt_SPIM.nii.gz	19974328	48	47	1
 README	39193	143	140	3
-.bidsignore	2951	227	225	2
+.bidsignore	2964	228	226	2

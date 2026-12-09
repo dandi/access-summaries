@@ -562,6 +562,9 @@ AWS/ap-southeast-5:
 AWS/ca-central-1:
   latitude: '45.5088'
   longitude: '-73.5878'
+AWS/ca-west-1:
+  latitude: 51.05
+  longitude: -114.0879
 AWS/cn-north-1:
   latitude: '39.9075'
   longitude: '116.3972'
@@ -7135,6 +7138,9 @@ MKD/608:
 MKD/609: *id032
 MKD/701: *id032
 MKD/703: *id032
+MKD/802:
+  latitude: 41.5582
+  longitude: 21.5558
 MKD/804: *id032
 MKD/816: *id032
 ML/Bamako:
@@ -10188,6 +10194,9 @@ SVN/112:
 SVN/113:
   latitude: 46.4241
   longitude: 15.5283
+SVN/117:
+  latitude: 46.2408
+  longitude: 14.4252
 SVN/120:
   latitude: 46.1784
   longitude: 15.4424
@@ -12692,6 +12701,9 @@ YEM:
 YEM/AD:
   latitude: 12.8087
   longitude: 44.7544
+YEM/DH:
+  latitude: 14.6805
+  longitude: 44.2001
 YEM/SA:
   latitude: 15.3494
   longitude: 44.2115

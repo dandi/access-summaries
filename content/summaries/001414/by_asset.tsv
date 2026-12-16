@@ -25,7 +25,7 @@ sub-KX-alb1/sub-KX-alb1_ses-20230111-1-bPAC-KX-ROI1-LED200ms_ophys.nwb	733538402
 sub-alb16/sub-alb16_ses-20240422-16-bPAC-awake-ROI3_ophys.nwb	6684082630	602	49	10
 sub-alb14/sub-alb14_ses-20240422-14-bPAC-awake-ROI2_ophys.nwb	5965672678	554	45	9
 sub-alb588-IP3R2-KO/sub-alb588-IP3R2-KO_ses-20240530-588-KO-awake-ROI2_ophys.nwb	6487634105	530	45	11
-sub-Ca10/sub-Ca10_ses-20250108-10-ctrl-KX-LED3s_ophys.nwb	8809116769	1095	62	10
+sub-Ca10/sub-Ca10_ses-20250108-10-ctrl-KX-LED3s_ophys.nwb	8809116769	1095	62	9
 sub-25ms-alb14/sub-25ms-alb14_ses-20250328-14-bPAC-KX-ROI4-LED25ms_ophys.nwb	6149177358	516	49	10
 sub-alb576-IP3R2-KO/sub-alb576-IP3R2-KO_ses-20240315-576-KO-awake-ROI1_ophys.nwb	6219558502	547	48	9
 sub-alb16/sub-alb16_ses-20240422-16-bPAC-awake-ROI1_ophys.nwb	5680087338	654	58	12
@@ -45,7 +45,7 @@ sub-alb13/sub-alb13_ses-20240423-13-bPAC-awake-ROI4_ophys.nwb	5939524706	482	44	
 sub-25ms-alb16/sub-25ms-alb16_ses-20250328-16-bPAC-KX-ROI3-LED25ms_ophys.nwb	6233509097	598	52	11
 sub-Mlc1-PF136/sub-Mlc1-PF136_ses-20220512-Mlc1PF136-awake-startle-rec1_ophys.nwb	23976177721	1319	47	10
 sub-KX-alb13/sub-KX-alb13_ses-20231018-13-ctrl-KX-ROI4-LED1s_ophys.nwb	6711599318	489	49	10
-sub-Ca7/sub-Ca7_ses-20250110-7-bPAC-awake-rec1_ophys.nwb	8308332835	956	64	11
+sub-Ca7/sub-Ca7_ses-20250110-7-bPAC-awake-rec1_ophys.nwb	8308332835	956	64	10
 sub-alb13/sub-alb13_ses-20240423-13-bPAC-awake-ROI2_ophys.nwb	6659948714	537	52	11
 sub-PF5/sub-PF5_ses-20240409-5-ctrl-KX-LED3s_ophys.nwb	8898937249	1261	53	9
 sub-whisk-alb2/sub-whisk-alb2_ses-20250123-2-ctrl-KX-ROI2-whisker2min_ophys.nwb	6110877627	551	57	17
@@ -68,7 +68,7 @@ sub-Ca15/sub-Ca15_ses-20250327-15-bPAC-KX-LED25ms-rec3_ophys.nwb	8057340365	958	
 sub-PF3/sub-PF3_ses-20240412-3-bPAC-awake-rec1_ophys.nwb	8288955955	943	53	10
 sub-whisk-alb7/sub-whisk-alb7_ses-20250125-7-ctrl-KX-ROI2-whisker2min_ophys.nwb	6706980954	523	56	11
 sub-alb12/sub-alb12_ses-20240422-12-bPAC-awake-ROI4_ophys.nwb	5666602876	478	42	9
-sub-KX-alb10/sub-KX-alb10_ses-20231018-10-ctrl-KX-ROI1-LED1s_ophys.nwb	6516745006	526	57	11
+sub-KX-alb10/sub-KX-alb10_ses-20231018-10-ctrl-KX-ROI1-LED1s_ophys.nwb	6516745006	526	57	10
 sub-Ca581-IP3R2-WT/sub-Ca581-IP3R2-WT_ses-20250214-581-WT-awake-rec2_ophys.nwb	7901630269	903	61	9
 sub-KX-alb6/sub-KX-alb6_ses-20231018-6-bPAC-KX-ROI1-Rec1-LED1s_ophys.nwb	5579668065	581	47	10
 sub-KX-alb14/sub-KX-alb14_ses-20231018-14-ctrl-KX-ROI1-LED1s_ophys.nwb	6581214433	619	46	9
@@ -193,7 +193,7 @@ sub-Ca7/sub-Ca7_ses-20250107-7-bPAC-KX-LED1s-2_ophys.nwb	6608325331	929	53	17
 sub-Ca9/sub-Ca9_ses-20250107-9-ctrl-KX-LED3s_ophys.nwb	6106341574	917	47	9
 sub-PF602-IP3R2-WT/sub-PF602-IP3R2-WT_ses-20240801-602-WT-awake-rec3_ophys.nwb	5127232681	724	39	8
 sub-alb19/sub-alb19_ses-20240423-19-ctrl-awake-ROI3_ophys.nwb	6146287565	483	35	9
-sub-Ca17/sub-Ca17_ses-20250327-17-bPAC-KX-LED25ms-rec4_ophys.nwb	7948002833	907	44	10
+sub-Ca17/sub-Ca17_ses-20250327-17-bPAC-KX-LED25ms-rec4_ophys.nwb	7948002833	907	44	9
 sub-PF5/sub-PF5_ses-20240409-5-ctrl-KX-LED1s_ophys.nwb	7215719451	1244	50	10
 sub-Ca6/sub-Ca6_ses-20250117-6-ctrl-KX-LED25ms-rec4_ophys.nwb	6801044935	897	52	10
 sub-KX-alb10/sub-KX-alb10_ses-20231018-10-ctrl-KX-ROI2-1-LED1s_ophys.nwb	3860724325	504	43	10
@@ -414,7 +414,7 @@ sub-PF-GCaMP2/sub-PF-GCaMP2_ses-PF-GCaMP2-bPAC-region4_ophys.nwb	816749604	285	4
 sub-PF596-IP3R2-KO/sub-PF596-IP3R2-KO_ses-20240530-596-KO-awake-rec4_ophys.nwb	5116610433	717	47	8
 sub-KX-alb7/sub-KX-alb7_ses-20231018-7-bPAC-KX-ROI1-LED1s_ophys.nwb	4321396657	554	39	13
 sub-alb489-IP3R2-WT/sub-alb489-IP3R2-WT_ses-20240315-489-WT-awake-ROI1_ophys.nwb	3991557751	531	40	8
-sub-KX-alb8/sub-KX-alb8_ses-20231018-8-bPAC-KX-ROI1-LED1s_ophys.nwb	3767109128	618	41	10
+sub-KX-alb8/sub-KX-alb8_ses-20231018-8-bPAC-KX-ROI1-LED1s_ophys.nwb	3767109128	618	41	9
 sub-whisk-PF483-IP3R2-WT/sub-whisk-PF483-IP3R2-WT_ses-20240104-PF483-whisker1min_ophys.nwb	12091588212	1731	52	14
 sub-PF586-IP3R2-KO/sub-PF586-IP3R2-KO_ses-20240503-586-KO-awake-rec4_ophys.nwb	5823793967	720	41	8
 sub-alb580-IP3R2-WT/sub-alb580-IP3R2-WT_ses-20240315-580-WT-awake-ROI2_ophys.nwb	5157797409	532	37	12
@@ -433,10 +433,10 @@ sub-PF-GCaMP2/sub-PF-GCaMP2_ses-PF-GCaMP2-bPAC-region5_ophys.nwb	995492039	225	3
 sub-Ca680-IP3R2-KO/sub-Ca680-IP3R2-KO_ses-20250214-680-KO-awake-rec1_ophys.nwb	6593653571	1080	58	9
 sub-Ca9/sub-Ca9_ses-20250107-9-ctrl-KX-LED200ms_ophys.nwb	6899714097	928	50	12
 sub-PF4/sub-PF4_ses-20240413-4-bPAC-awake-rec4_ophys.nwb	5908505487	879	38	8
-sub-PF-GCaMP3/sub-PF-GCaMP3_ses-PF-GCaMP3-bPAC-region5_ophys.nwb	940759798	258	51	10
+sub-PF-GCaMP3/sub-PF-GCaMP3_ses-PF-GCaMP3-bPAC-region5_ophys.nwb	940759798	258	51	9
 sub-whisk-alb10/sub-whisk-alb10_ses-20250123-10-ctrl-KX-ROI3-whisker2min_ophys.nwb	6656000563	524	44	11
 sub-alb566-IP3R2-WT/sub-alb566-IP3R2-WT_ses-20240314-566-WT-awake-ROI4_ophys.nwb	4886063457	613	43	10
-sub-Ca593-IP3R2-KO/sub-Ca593-IP3R2-KO_ses-20250214-593-KO-awake-rec4_ophys.nwb	7138565858	1069	54	12
+sub-Ca593-IP3R2-KO/sub-Ca593-IP3R2-KO_ses-20250214-593-KO-awake-rec4_ophys.nwb	7138565858	1069	54	11
 sub-PF1/sub-PF1_ses-20240412-1-bPAC-awake-rec2_ophys.nwb	8758794575	1062	47	11
 sub-alb590-IP3R2-KO/sub-alb590-IP3R2-KO_ses-20240530-590-KO-awake-ROI2_ophys.nwb	6506667027	454	46	15
 sub-alb566-IP3R2-WT/sub-alb566-IP3R2-WT_ses-20240314-566-WT-awake-ROI1_ophys.nwb	5162952431	490	41	11

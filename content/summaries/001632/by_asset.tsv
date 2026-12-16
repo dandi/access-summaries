@@ -80,7 +80,7 @@ sub-60s-50percentD-F3/sub-60s-50percentD-F3_ses-day06.nwb	269689583	154	55	5
 sub-60s-10percentD-F1/sub-60s-10percentD-F1_ses-day30.nwb	269305885	118	56	5
 sub-60s-few-ctxt-F1/sub-60s-few-ctxt-F1_ses-day07.nwb	23231856	88	62	4
 sub-60s-few-F3/sub-60s-few-F3_ses-day08.nwb	21958848	79	61	4
-sub-600s-bgdmilk-M3/sub-600s-bgdmilk-M3_ses-day04.nwb	25084720	115	62	6
+sub-600s-bgdmilk-M3/sub-600s-bgdmilk-M3_ses-day04.nwb	25084720	115	62	5
 sub-60s-10percentD-M3/sub-60s-10percentD-M3_ses-day29.nwb	251270069	111	51	5
 sub-60s-50percentD-F4/sub-60s-50percentD-F4_ses-day09.nwb	268677917	120	52	5
 sub-60s-50percent-M1/sub-60s-50percent-M1_ses-day01.nwb	201393783	589	137	68
@@ -164,7 +164,7 @@ sub-60s-F2/sub-60s-F2_ses-day05.nwb	51950081	156	79	6
 sub-300s-F1/sub-300s-F1_ses-day05.nwb	37333433	139	84	13
 sub-30s-M1/sub-30s-M1_ses-day04.nwb	109559945	165	76	7
 sub-60s-50percentD-M4/sub-60s-50percentD-M4_ses-day11.nwb	262860860	109	50	5
-sub-60s-10percentD-M4/sub-60s-10percentD-M4_ses-day23.nwb	235679317	138	49	6
+sub-60s-10percentD-M4/sub-60s-10percentD-M4_ses-day23.nwb	235679317	138	49	5
 sub-600sD-F10/sub-600sD-F10_ses-day08.nwb	402194883	172	75	6
 sub-60sD-M8/sub-60sD-M8_ses-day07.nwb	407765283	181	71	6
 sub-60s-10percentD-F2/sub-60s-10percentD-F2_ses-day26.nwb	253177102	113	49	5
@@ -307,7 +307,7 @@ sub-30s-M1/sub-30s-M1_ses-day03.nwb	89035281	143	68	7
 sub-60sD-F11/sub-60sD-F11_ses-day05.nwb	343283468	168	70	6
 sub-60s-10percentD-M4/sub-60s-10percentD-M4_ses-day05.nwb	217661863	128	44	5
 sub-30s-F1/sub-30s-F1_ses-day04.nwb	93514857	248	69	8
-sub-600s-bgdmilk-F3/sub-600s-bgdmilk-F3_ses-day08.nwb	25743373	95	56	5
+sub-600s-bgdmilk-F3/sub-600s-bgdmilk-F3_ses-day08.nwb	25743373	95	56	4
 sub-600s-M4/sub-600s-M4_ses-day06.nwb	41275553	129	71	7
 sub-60s-F5/sub-60s-F5_ses-day02.nwb	72741293	187	70	7
 sub-FC-135sD-F6/sub-FC-135sD-F6_ses-day02.nwb	61549356	169	48	6
@@ -413,7 +413,7 @@ sub-60s-10percentD-M4/sub-60s-10percentD-M4_ses-day17.nwb	200869569	114	42	5
 sub-60s-few-ctxt-F2/sub-60s-few-ctxt-F2_ses-day04.nwb	25141760	106	62	4
 sub-60s-50percentD-M5/sub-60s-50percentD-M5_ses-day02.nwb	246625485	121	44	6
 sub-60s-few-M6/sub-60s-few-M6_ses-day08.nwb	18821376	83	57	4
-sub-600s-M1/sub-600s-M1_ses-day02.nwb	32632016	129	75	8
+sub-600s-M1/sub-600s-M1_ses-day02.nwb	32632016	129	75	7
 sub-FC-135sD-M1/sub-FC-135sD-M1_ses-day02.nwb	58074363	164	43	5
 sub-60s-50percentD-F4/sub-60s-50percentD-F4_ses-day01.nwb	730898509	957	130	69
 sub-60s-10percentD-M5/sub-60s-10percentD-M5_ses-day19.nwb	226814181	162	48	5
@@ -560,7 +560,7 @@ sub-60s-F4/sub-60s-F4_ses-day08.nwb	54368553	128	64	7
 sub-60sD-F7/sub-60sD-F7_ses-day02.nwb	397755021	156	71	6
 sub-60s-10percentD-M5/sub-60s-10percentD-M5_ses-day13.nwb	180780593	99	34	5
 sub-60s-50percentD-M5/sub-60s-50percentD-M5_ses-day10.nwb	200967981	119	39	5
-sub-30s-M2/sub-30s-M2_ses-day03.nwb	73002121	166	66	8
+sub-30s-M2/sub-30s-M2_ses-day03.nwb	73002121	166	66	7
 sub-60s-F1/sub-60s-F1_ses-day05.nwb	50379689	119	66	6
 sub-60s-fewD-M9/sub-60s-fewD-M9_ses-day01.nwb	198007717	763	124	68
 sub-60sD-F7/sub-60sD-F7_ses-day08.nwb	341847816	152	61	6
@@ -654,13 +654,13 @@ sub-60s-50percent-M2/sub-60s-50percent-M2_ses-day10.nwb	20383441	67	43	4
 sub-60s-10percentD-M5/sub-60s-10percentD-M5_ses-day09.nwb	171155945	80	31	5
 sub-60s-CSminus-F1/sub-60s-CSminus-F1_ses-day02.nwb	18324161	64	40	4
 sub-60s-M1/sub-60s-M1_ses-day05.nwb	46547777	108	65	6
-sub-60s-10percentD-F6/sub-60s-10percentD-F6_ses-day13.nwb	173746397	104	35	6
+sub-60s-10percentD-F6/sub-60s-10percentD-F6_ses-day13.nwb	173746397	104	35	5
 sub-300s-F2/sub-300s-F2_ses-day06.nwb	27212200	98	63	10
 sub-3600sD-M2/sub-3600sD-M2_ses-day06.nwb	490005818	161	47	8
 sub-60s-few-M3/sub-60s-few-M3_ses-day01.nwb	64283512	298	122	67
 sub-60sD-F7/sub-60sD-F7_ses-day03.nwb	382693106	178	70	6
 sub-60s-50percentD-F1/sub-60s-50percentD-F1_ses-day10.nwb	208452698	104	37	5
-sub-60s-50percentD-F4/sub-60s-50percentD-F4_ses-day12.nwb	264145303	164	46	6
+sub-60s-50percentD-F4/sub-60s-50percentD-F4_ses-day12.nwb	264145303	164	46	5
 sub-600sD-F6/sub-600sD-F6_ses-day01.nwb	847850622	676	152	71
 sub-60s-fewD-F9/sub-60s-fewD-F9_ses-day02.nwb	54846112	92	48	4
 sub-60s-CSminus-M3/sub-60s-CSminus-M3_ses-day02.nwb	29740273	115	50	4
@@ -723,7 +723,7 @@ sub-60s-few-M4/sub-60s-few-M4_ses-day07.nwb	17088688	75	48	6
 sub-60s-10percentD-M3/sub-60s-10percentD-M3_ses-day11.nwb	229087913	105	38	7
 sub-600sD-F7/sub-600sD-F7_ses-day05.nwb	346831908	124	56	7
 sub-60s-few-ctxt-M1/sub-60s-few-ctxt-M1_ses-day07.nwb	14867008	58	41	5
-sub-60s-10percentD-F6/sub-60s-10percentD-F6_ses-day05.nwb	181562761	102	35	7
+sub-60s-10percentD-F6/sub-60s-10percentD-F6_ses-day05.nwb	181562761	102	35	6
 sub-30s-M3/sub-30s-M3_ses-day06.nwb	74182681	144	54	9
 sub-600s-bgdmilk-M1/sub-600s-bgdmilk-M1_ses-day02.nwb	20828617	74	48	6
 sub-60s-10percentD-M1/sub-60s-10percentD-M1_ses-day12.nwb	234002388	96	40	7
@@ -840,7 +840,7 @@ sub-60s-10percentD-M3/sub-60s-10percentD-M3_ses-day28.nwb	189826077	113	36	5
 sub-60s-50percentD-M6/sub-60s-50percentD-M6_ses-day01.nwb	589887023	880	112	69
 sub-60s-10percentD-M4/sub-60s-10percentD-M4_ses-day22.nwb	182373200	92	34	5
 sub-60s-10percentD-M5/sub-60s-10percentD-M5_ses-day12.nwb	172080453	86	31	5
-sub-60s-fewD-F7/sub-60s-fewD-F7_ses-day05.nwb	68306076	120	52	5
+sub-60s-fewD-F7/sub-60s-fewD-F7_ses-day05.nwb	68306076	120	52	4
 sub-60s-50percent-M1/sub-60s-50percent-M1_ses-day06.nwb	26500537	83	40	4
 sub-60s-few-F2/sub-60s-few-F2_ses-day05.nwb	19092480	72	46	4
 sub-60s-M2/sub-60s-M2_ses-day05.nwb	67690769	137	71	6
@@ -922,7 +922,7 @@ sub-60s-10percentD-M3/sub-60s-10percentD-M3_ses-day09.nwb	191673440	101	35	5
 sub-60sD-F8/sub-60sD-F8_ses-day04.nwb	321892223	172	59	6
 sub-300s-M1/sub-300s-M1_ses-day05.nwb	29902465	110	62	9
 sub-60s-10percentD-F5/sub-60s-10percentD-F5_ses-day28.nwb	207042425	106	37	5
-sub-60sD-F9/sub-60sD-F9_ses-day04.nwb	325678814	162	62	7
+sub-60sD-F9/sub-60sD-F9_ses-day04.nwb	325678814	162	62	6
 sub-60s-M6/sub-60s-M6_ses-day04.nwb	67047937	134	64	6
 sub-60s-10percentD-M4/sub-60s-10percentD-M4_ses-day12.nwb	168633189	92	30	6
 sub-60s-F10/sub-60s-F10_ses-day02.nwb	39308929	127	67	7
@@ -1087,7 +1087,7 @@ sub-60s-M4/sub-60s-M4_ses-day04.nwb	76268381	155	69	6
 sub-60s-10percentD-F6/sub-60s-10percentD-F6_ses-day14.nwb	181612121	111	36	5
 sub-60sD-M7/sub-60sD-M7_ses-day08.nwb	353346931	157	60	7
 sub-60s-F4/sub-60s-F4_ses-day02.nwb	107268073	129	59	7
-sub-60s-10percentD-M2/sub-60s-10percentD-M2_ses-day05.nwb	197940057	135	38	7
+sub-60s-10percentD-M2/sub-60s-10percentD-M2_ses-day05.nwb	197940057	135	38	6
 sub-600sD-F8/sub-600sD-F8_ses-day03.nwb	331648145	137	60	6
 sub-60s-few-F1/sub-60s-few-F1_ses-day03.nwb	18607928	69	48	5
 sub-60s-F4/sub-60s-F4_ses-day03.nwb	59889529	131	61	7
@@ -1104,7 +1104,7 @@ sub-60s-10percentD-F5/sub-60s-10percentD-F5_ses-day18.nwb	196649603	84	35	5
 sub-60s-F10/sub-60s-F10_ses-day06.nwb	32250697	120	65	6
 sub-300s-M3/sub-300s-M3_ses-day07.nwb	27174688	107	70	8
 sub-60s-few-M2/sub-60s-few-M2_ses-day03.nwb	17584800	68	48	4
-sub-FC-45sD-M6/sub-FC-45sD-M6_ses-day01.nwb	85221057	357	62	20
+sub-FC-45sD-M6/sub-FC-45sD-M6_ses-day01.nwb	85221057	357	62	19
 sub-60s-few-F4/sub-60s-few-F4_ses-day03.nwb	24808921	94	52	4
 sub-600s-M5/sub-600s-M5_ses-day02.nwb	29112041	96	62	6
 sub-60s-10percentD-M5/sub-60s-10percentD-M5_ses-day23.nwb	189683231	126	36	5
@@ -1188,7 +1188,7 @@ sub-60s-F10/sub-60s-F10_ses-day01.nwb	157157429	594	142	69
 sub-60s-CSminus-F3/sub-60s-CSminus-F3_ses-day04.nwb	23509681	81	47	4
 sub-60s-few-F3/sub-60s-few-F3_ses-day03.nwb	19128336	70	47	4
 sub-300s-F3/sub-300s-F3_ses-day05.nwb	38148897	146	68	8
-sub-60s-10percentD-F3/sub-60s-10percentD-F3_ses-day12.nwb	190703277	112	38	6
+sub-60s-10percentD-F3/sub-60s-10percentD-F3_ses-day12.nwb	190703277	112	38	5
 sub-60s-10percentD-M5/sub-60s-10percentD-M5_ses-day17.nwb	170436090	76	31	5
 sub-60s-10percentD-F1/sub-60s-10percentD-F1_ses-day19.nwb	189005289	116	36	6
 sub-60s-10percentD-M2/sub-60s-10percentD-M2_ses-day15.nwb	179720358	134	34	5
@@ -1200,7 +1200,7 @@ sub-60s-50percentD-F1/sub-60s-50percentD-F1_ses-day09.nwb	181825877	94	32	5
 sub-60s-10percentD-F2/sub-60s-10percentD-F2_ses-day16.nwb	194146547	90	36	5
 sub-60s-F5/sub-60s-F5_ses-day07.nwb	66011093	119	62	6
 sub-600s-bgdmilk-M2/sub-600s-bgdmilk-M2_ses-day03.nwb	30331313	99	49	4
-sub-60s-10percentD-F3/sub-60s-10percentD-F3_ses-day23.nwb	175287105	118	38	6
+sub-60s-10percentD-F3/sub-60s-10percentD-F3_ses-day23.nwb	175287105	118	38	5
 sub-30s-F1/sub-30s-F1_ses-day07.nwb	107073125	159	58	8
 sub-60s-10percentD-M2/sub-60s-10percentD-M2_ses-day17.nwb	195250810	130	38	5
 sub-3600sD-F2/sub-3600sD-F2_ses-day08.nwb	500433565	129	42	8

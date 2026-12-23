@@ -565,6 +565,12 @@ AWS/ap-southeast-3:
 AWS/ap-southeast-5:
   latitude: '3.1412'
   longitude: '101.6865'
+AWS/ap-southeast-6:
+  latitude: -36.8504
+  longitude: 174.7675
+AWS/ap-southeast-7:
+  latitude: 13.7551
+  longitude: 100.5057
 AWS/ca-central-1:
   latitude: '45.5088'
   longitude: '-73.5878'
@@ -728,6 +734,9 @@ Azure/eastus2euap:
 Azure/germanyn:
   latitude: 52.5196
   longitude: 13.4069
+Azure/germanywc:
+  latitude: 50.1169
+  longitude: 8.6837
 Azure/italynorth:
   latitude: 45.4722
   longitude: 9.1922
@@ -785,6 +794,9 @@ Azure/swedensouth:
 Azure/switzerlandn:
   latitude: 47.3643
   longitude: 8.5437
+Azure/uaenorth:
+  latitude: 25.0734
+  longitude: 55.2979
 Azure/uksouth:
   latitude: 51.5081
   longitude: -0.1278
@@ -1934,6 +1946,9 @@ CIV: &id004
   latitude: 7.4914
   longitude: -5.5686
 CIV/AB: *id004
+CIV/BS:
+  latitude: 7.4914
+  longitude: -5.5686
 CIV/CM: *id004
 CL/Antofagasta:
   latitude: -22.3427801
@@ -2635,6 +2650,9 @@ DEU/TH:
 DJ/Djibouti:
   latitude: 11.8145966
   longitude: 42.8453061
+DJI:
+  latitude: 11.9763
+  longitude: 42.4988
 DJI/DJ:
   latitude: 11.5524
   longitude: 43.037
@@ -8651,6 +8669,9 @@ PL/West Pomerania:
 PNG:
   latitude: -5.6953
   longitude: 143.9102
+PNG/ESW:
+  latitude: -4.2508
+  longitude: 143.391
 PNG/MPL:
   latitude: -6.3992
   longitude: 146.83
@@ -8845,6 +8866,9 @@ PSE: &id045
   latitude: 32.0474
   longitude: 35.2913
 PSE/BTH: *id045
+PSE/DEB:
+  latitude: 32.0474
+  longitude: 35.2913
 PSE/GZA: *id045
 PSE/HBN: *id045
 PSE/JEM: *id045
@@ -10216,6 +10240,9 @@ SVN/029:
 SVN/032:
   latitude: 45.9421
   longitude: 14.6714
+SVN/035:
+  latitude: 45.5679
+  longitude: 13.9929
 SVN/036:
   latitude: 45.9922
   longitude: 13.9955
@@ -10306,6 +10333,9 @@ SVN/140:
 SVN/142: &id049
   latitude: 46.0608
   longitude: 14.9153
+SVN/144:
+  latitude: 46.3914
+  longitude: 15.3705
 SVN/164:
   latitude: 46.2055
   longitude: 14.5417
@@ -10431,6 +10461,9 @@ SY/Tartus:
 SYC:
   latitude: -4.6767
   longitude: 55.4802
+SYC/09:
+  latitude: -4.632
+  longitude: 55.4483
 SYC/16:
   latitude: -4.6075
   longitude: 55.4533
@@ -12484,6 +12517,9 @@ VGB:
 VI/Saint Thomas Island:
   latitude: 18.3180435
   longitude: -64.9539234
+VIR:
+  latitude: 17.7467
+  longitude: -64.7792
 VIR/C:
   latitude: 17.7467
   longitude: -64.7792
@@ -12616,6 +12652,9 @@ VNM/09:
 VNM/13:
   latitude: 21.223
   longitude: 107.181
+VNM/14:
+  latitude: 20.7292
+  longitude: 105.34
 VNM/18:
   latitude: 20.2722
   longitude: 105.852
@@ -12646,6 +12685,9 @@ VNM/27:
 VNM/29:
   latitude: 14.9971
   longitude: 108.686
+VNM/31:
+  latitude: 14.1075
+  longitude: 108.971
 VNM/33:
   latitude: 12.7691
   longitude: 108.133
